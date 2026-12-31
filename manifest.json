@@ -1,0 +1,10 @@
+{
+    "name": "Smooth Visuals",
+    "id": "smoothvisuals",
+    "author": "Alexander",
+    "latest": {
+        "0.6.0": "0.1.1",
+        "0.6.1": "0.1.1",
+        "0.6.3": "0.1.1"
+    }
+}
